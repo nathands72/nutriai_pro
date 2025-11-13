@@ -1,0 +1,1702 @@
+[
+  {
+    "english_name": "Child's Pose",
+    "sanskrit_name": "Balasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 120,
+    "video_link": "https://youtube.com/watch?v=example-balasana",
+    "instructions": "Kneel on the floor, sit back on your heels. Extend your arms forward and rest your forehead on the mat. Breathe deeply.",
+    "breathing": "Deep, slow breaths through the nose",
+    "benefits": [
+      "Relieves back tension",
+      "Calms the mind",
+      "Stretches hips"
+    ],
+    "precautions": "Avoid if you have knee injuries",
+    "modifications": "Place a pillow under your hips or between your thighs",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Downward-Facing Dog",
+    "sanskrit_name": "Adho Mukha Svanasana",
+    "difficulty": "Intermediate",
+    "duration_seconds": 60,
+    "video_link": "https://youtube.com/watch?v=example-adho-mukha",
+    "instructions": "Start on hands and knees. Tuck your toes, lift your hips up and back. Form an inverted V shape. Press your hands into the mat.",
+    "breathing": "Steady, even breaths",
+    "benefits": [
+      "Strengthens arms and legs",
+      "Stretches hamstrings",
+      "Energizes the body"
+    ],
+    "precautions": "Avoid if you have wrist or shoulder injuries",
+    "modifications": "Bend knees slightly or use blocks under hands",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Warrior I",
+    "sanskrit_name": "Virabhadrasana I",
+    "difficulty": "Intermediate",
+    "duration_seconds": 45,
+    "video_link": "https://youtube.com/watch?v=example-warrior-1",
+    "instructions": "Step one foot back, turn it out 45 degrees. Bend front knee to 90 degrees. Raise arms overhead. Keep back leg straight.",
+    "breathing": "Breathe deeply, hold the pose",
+    "benefits": [
+      "Strengthens legs",
+      "Opens hips",
+      "Builds focus"
+    ],
+    "precautions": "Avoid if you have knee or hip injuries",
+    "modifications": "Reduce depth of lunge or use wall support",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Tree Pose",
+    "sanskrit_name": "Vrikshasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 60,
+    "video_link": "https://youtube.com/watch?v=example-tree",
+    "instructions": "Stand on one foot. Place the other foot on inner thigh or calf (not knee). Bring hands to heart center or overhead.",
+    "breathing": "Steady breathing, focus on a point",
+    "benefits": [
+      "Improves balance",
+      "Strengthens legs",
+      "Enhances focus"
+    ],
+    "precautions": "Use wall support if needed",
+    "modifications": "Place foot on ankle instead of thigh",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Corpse Pose",
+    "sanskrit_name": "Savasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 300,
+    "video_link": "https://youtube.com/watch?v=example-savasana",
+    "instructions": "Lie flat on your back. Arms at your sides, palms up. Close your eyes. Relax completely. Let go of all effort.",
+    "breathing": "Natural, relaxed breathing",
+    "benefits": [
+      "Deep relaxation",
+      "Reduces stress",
+      "Restores energy"
+    ],
+    "precautions": "None",
+    "modifications": "Place a pillow under your head or knees",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Mountain Pose",
+    "sanskrit_name": "Tadasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 35,
+    "video_link": "https://youtube.com/watch?v=example-tadasana",
+    "instructions": "Practice Mountain Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves standing",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Standing"
+  },
+  {
+    "english_name": "Forward Fold",
+    "sanskrit_name": "Uttanasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 36,
+    "video_link": "https://youtube.com/watch?v=example-uttanasana",
+    "instructions": "Practice Forward Fold mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Cobra Pose",
+    "sanskrit_name": "Bhujangasana",
+    "difficulty": "Beginner",
+    "duration_seconds": 37,
+    "video_link": "https://youtube.com/watch?v=example-bhujangasana",
+    "instructions": "Practice Cobra Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves backbend",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Backbend"
+  },
+  {
+    "english_name": "Warrior II",
+    "sanskrit_name": "Virabhadrasana II",
+    "difficulty": "Intermediate",
+    "duration_seconds": 38,
+    "video_link": "https://youtube.com/watch?v=example-virabhadrasana ii",
+    "instructions": "Practice Warrior II mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves strength",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Triangle Pose",
+    "sanskrit_name": "Trikonasana",
+    "difficulty": "Intermediate",
+    "duration_seconds": 39,
+    "video_link": "https://youtube.com/watch?v=example-trikonasana",
+    "instructions": "Practice Triangle Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Plank Pose",
+    "sanskrit_name": "Phalakasana",
+    "difficulty": "Intermediate",
+    "duration_seconds": 40,
+    "video_link": "https://youtube.com/watch?v=example-phalakasana",
+    "instructions": "Practice Plank Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves strength",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Bridge Pose",
+    "sanskrit_name": "Setu Bandhasana",
+    "difficulty": "Intermediate",
+    "duration_seconds": 41,
+    "video_link": "https://youtube.com/watch?v=example-setu bandhasana",
+    "instructions": "Practice Bridge Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves backbend",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Backbend"
+  },
+  {
+    "english_name": "Seated Forward Bend",
+    "sanskrit_name": "Paschimottanasana",
+    "difficulty": "Intermediate",
+    "duration_seconds": 42,
+    "video_link": "https://youtube.com/watch?v=example-paschimottanasana",
+    "instructions": "Practice Seated Forward Bend mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Headstand",
+    "sanskrit_name": "Sirsasana",
+    "difficulty": "Advanced",
+    "duration_seconds": 43,
+    "video_link": "https://youtube.com/watch?v=example-sirsasana",
+    "instructions": "Practice Headstand mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves inversion",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Inversion"
+  },
+  {
+    "english_name": "Crow Pose",
+    "sanskrit_name": "Bakasana",
+    "difficulty": "Advanced",
+    "duration_seconds": 44,
+    "video_link": "https://youtube.com/watch?v=example-bakasana",
+    "instructions": "Practice Crow Pose mindfully. Follow your instructor's guidance.",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves balance",
+      "Enhances flexibility",
+      "Builds strength"
+    ],
+    "precautions": "Listen to your body",
+    "modifications": "Adjust as needed for your level",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 1",
+    "sanskrit_name": "Asana1",
+    "difficulty": "Beginner",
+    "duration_seconds": 30,
+    "video_link": "https://youtube.com/watch?v=example-asana1",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 2",
+    "sanskrit_name": "Asana2",
+    "difficulty": "Intermediate",
+    "duration_seconds": 31,
+    "video_link": "https://youtube.com/watch?v=example-asana2",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 3",
+    "sanskrit_name": "Asana3",
+    "difficulty": "Advanced",
+    "duration_seconds": 32,
+    "video_link": "https://youtube.com/watch?v=example-asana3",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 4",
+    "sanskrit_name": "Asana4",
+    "difficulty": "Beginner",
+    "duration_seconds": 33,
+    "video_link": "https://youtube.com/watch?v=example-asana4",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 5",
+    "sanskrit_name": "Asana5",
+    "difficulty": "Intermediate",
+    "duration_seconds": 34,
+    "video_link": "https://youtube.com/watch?v=example-asana5",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 6",
+    "sanskrit_name": "Asana6",
+    "difficulty": "Advanced",
+    "duration_seconds": 35,
+    "video_link": "https://youtube.com/watch?v=example-asana6",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 7",
+    "sanskrit_name": "Asana7",
+    "difficulty": "Beginner",
+    "duration_seconds": 36,
+    "video_link": "https://youtube.com/watch?v=example-asana7",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 8",
+    "sanskrit_name": "Asana8",
+    "difficulty": "Intermediate",
+    "duration_seconds": 37,
+    "video_link": "https://youtube.com/watch?v=example-asana8",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 9",
+    "sanskrit_name": "Asana9",
+    "difficulty": "Advanced",
+    "duration_seconds": 38,
+    "video_link": "https://youtube.com/watch?v=example-asana9",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 10",
+    "sanskrit_name": "Asana10",
+    "difficulty": "Beginner",
+    "duration_seconds": 39,
+    "video_link": "https://youtube.com/watch?v=example-asana10",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 11",
+    "sanskrit_name": "Asana11",
+    "difficulty": "Intermediate",
+    "duration_seconds": 40,
+    "video_link": "https://youtube.com/watch?v=example-asana11",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 12",
+    "sanskrit_name": "Asana12",
+    "difficulty": "Advanced",
+    "duration_seconds": 41,
+    "video_link": "https://youtube.com/watch?v=example-asana12",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 13",
+    "sanskrit_name": "Asana13",
+    "difficulty": "Beginner",
+    "duration_seconds": 42,
+    "video_link": "https://youtube.com/watch?v=example-asana13",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 14",
+    "sanskrit_name": "Asana14",
+    "difficulty": "Intermediate",
+    "duration_seconds": 43,
+    "video_link": "https://youtube.com/watch?v=example-asana14",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 15",
+    "sanskrit_name": "Asana15",
+    "difficulty": "Advanced",
+    "duration_seconds": 44,
+    "video_link": "https://youtube.com/watch?v=example-asana15",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 16",
+    "sanskrit_name": "Asana16",
+    "difficulty": "Beginner",
+    "duration_seconds": 45,
+    "video_link": "https://youtube.com/watch?v=example-asana16",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 17",
+    "sanskrit_name": "Asana17",
+    "difficulty": "Intermediate",
+    "duration_seconds": 46,
+    "video_link": "https://youtube.com/watch?v=example-asana17",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 18",
+    "sanskrit_name": "Asana18",
+    "difficulty": "Advanced",
+    "duration_seconds": 47,
+    "video_link": "https://youtube.com/watch?v=example-asana18",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 19",
+    "sanskrit_name": "Asana19",
+    "difficulty": "Beginner",
+    "duration_seconds": 48,
+    "video_link": "https://youtube.com/watch?v=example-asana19",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 20",
+    "sanskrit_name": "Asana20",
+    "difficulty": "Intermediate",
+    "duration_seconds": 49,
+    "video_link": "https://youtube.com/watch?v=example-asana20",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 21",
+    "sanskrit_name": "Asana21",
+    "difficulty": "Advanced",
+    "duration_seconds": 50,
+    "video_link": "https://youtube.com/watch?v=example-asana21",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 22",
+    "sanskrit_name": "Asana22",
+    "difficulty": "Beginner",
+    "duration_seconds": 51,
+    "video_link": "https://youtube.com/watch?v=example-asana22",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 23",
+    "sanskrit_name": "Asana23",
+    "difficulty": "Intermediate",
+    "duration_seconds": 52,
+    "video_link": "https://youtube.com/watch?v=example-asana23",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 24",
+    "sanskrit_name": "Asana24",
+    "difficulty": "Advanced",
+    "duration_seconds": 53,
+    "video_link": "https://youtube.com/watch?v=example-asana24",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 25",
+    "sanskrit_name": "Asana25",
+    "difficulty": "Beginner",
+    "duration_seconds": 54,
+    "video_link": "https://youtube.com/watch?v=example-asana25",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 26",
+    "sanskrit_name": "Asana26",
+    "difficulty": "Intermediate",
+    "duration_seconds": 55,
+    "video_link": "https://youtube.com/watch?v=example-asana26",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 27",
+    "sanskrit_name": "Asana27",
+    "difficulty": "Advanced",
+    "duration_seconds": 56,
+    "video_link": "https://youtube.com/watch?v=example-asana27",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 28",
+    "sanskrit_name": "Asana28",
+    "difficulty": "Beginner",
+    "duration_seconds": 57,
+    "video_link": "https://youtube.com/watch?v=example-asana28",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 29",
+    "sanskrit_name": "Asana29",
+    "difficulty": "Intermediate",
+    "duration_seconds": 58,
+    "video_link": "https://youtube.com/watch?v=example-asana29",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 30",
+    "sanskrit_name": "Asana30",
+    "difficulty": "Advanced",
+    "duration_seconds": 59,
+    "video_link": "https://youtube.com/watch?v=example-asana30",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 31",
+    "sanskrit_name": "Asana31",
+    "difficulty": "Beginner",
+    "duration_seconds": 60,
+    "video_link": "https://youtube.com/watch?v=example-asana31",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 32",
+    "sanskrit_name": "Asana32",
+    "difficulty": "Intermediate",
+    "duration_seconds": 61,
+    "video_link": "https://youtube.com/watch?v=example-asana32",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 33",
+    "sanskrit_name": "Asana33",
+    "difficulty": "Advanced",
+    "duration_seconds": 62,
+    "video_link": "https://youtube.com/watch?v=example-asana33",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 34",
+    "sanskrit_name": "Asana34",
+    "difficulty": "Beginner",
+    "duration_seconds": 63,
+    "video_link": "https://youtube.com/watch?v=example-asana34",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 35",
+    "sanskrit_name": "Asana35",
+    "difficulty": "Intermediate",
+    "duration_seconds": 64,
+    "video_link": "https://youtube.com/watch?v=example-asana35",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 36",
+    "sanskrit_name": "Asana36",
+    "difficulty": "Advanced",
+    "duration_seconds": 65,
+    "video_link": "https://youtube.com/watch?v=example-asana36",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 37",
+    "sanskrit_name": "Asana37",
+    "difficulty": "Beginner",
+    "duration_seconds": 66,
+    "video_link": "https://youtube.com/watch?v=example-asana37",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 38",
+    "sanskrit_name": "Asana38",
+    "difficulty": "Intermediate",
+    "duration_seconds": 67,
+    "video_link": "https://youtube.com/watch?v=example-asana38",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 39",
+    "sanskrit_name": "Asana39",
+    "difficulty": "Advanced",
+    "duration_seconds": 68,
+    "video_link": "https://youtube.com/watch?v=example-asana39",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 40",
+    "sanskrit_name": "Asana40",
+    "difficulty": "Beginner",
+    "duration_seconds": 69,
+    "video_link": "https://youtube.com/watch?v=example-asana40",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 41",
+    "sanskrit_name": "Asana41",
+    "difficulty": "Intermediate",
+    "duration_seconds": 70,
+    "video_link": "https://youtube.com/watch?v=example-asana41",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 42",
+    "sanskrit_name": "Asana42",
+    "difficulty": "Advanced",
+    "duration_seconds": 71,
+    "video_link": "https://youtube.com/watch?v=example-asana42",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 43",
+    "sanskrit_name": "Asana43",
+    "difficulty": "Beginner",
+    "duration_seconds": 72,
+    "video_link": "https://youtube.com/watch?v=example-asana43",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 44",
+    "sanskrit_name": "Asana44",
+    "difficulty": "Intermediate",
+    "duration_seconds": 73,
+    "video_link": "https://youtube.com/watch?v=example-asana44",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 45",
+    "sanskrit_name": "Asana45",
+    "difficulty": "Advanced",
+    "duration_seconds": 74,
+    "video_link": "https://youtube.com/watch?v=example-asana45",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 46",
+    "sanskrit_name": "Asana46",
+    "difficulty": "Beginner",
+    "duration_seconds": 75,
+    "video_link": "https://youtube.com/watch?v=example-asana46",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 47",
+    "sanskrit_name": "Asana47",
+    "difficulty": "Intermediate",
+    "duration_seconds": 76,
+    "video_link": "https://youtube.com/watch?v=example-asana47",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 48",
+    "sanskrit_name": "Asana48",
+    "difficulty": "Advanced",
+    "duration_seconds": 77,
+    "video_link": "https://youtube.com/watch?v=example-asana48",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 49",
+    "sanskrit_name": "Asana49",
+    "difficulty": "Beginner",
+    "duration_seconds": 78,
+    "video_link": "https://youtube.com/watch?v=example-asana49",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 50",
+    "sanskrit_name": "Asana50",
+    "difficulty": "Intermediate",
+    "duration_seconds": 79,
+    "video_link": "https://youtube.com/watch?v=example-asana50",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 51",
+    "sanskrit_name": "Asana51",
+    "difficulty": "Advanced",
+    "duration_seconds": 80,
+    "video_link": "https://youtube.com/watch?v=example-asana51",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 52",
+    "sanskrit_name": "Asana52",
+    "difficulty": "Beginner",
+    "duration_seconds": 81,
+    "video_link": "https://youtube.com/watch?v=example-asana52",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 53",
+    "sanskrit_name": "Asana53",
+    "difficulty": "Intermediate",
+    "duration_seconds": 82,
+    "video_link": "https://youtube.com/watch?v=example-asana53",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 54",
+    "sanskrit_name": "Asana54",
+    "difficulty": "Advanced",
+    "duration_seconds": 83,
+    "video_link": "https://youtube.com/watch?v=example-asana54",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 55",
+    "sanskrit_name": "Asana55",
+    "difficulty": "Beginner",
+    "duration_seconds": 84,
+    "video_link": "https://youtube.com/watch?v=example-asana55",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 56",
+    "sanskrit_name": "Asana56",
+    "difficulty": "Intermediate",
+    "duration_seconds": 85,
+    "video_link": "https://youtube.com/watch?v=example-asana56",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 57",
+    "sanskrit_name": "Asana57",
+    "difficulty": "Advanced",
+    "duration_seconds": 86,
+    "video_link": "https://youtube.com/watch?v=example-asana57",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 58",
+    "sanskrit_name": "Asana58",
+    "difficulty": "Beginner",
+    "duration_seconds": 87,
+    "video_link": "https://youtube.com/watch?v=example-asana58",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 59",
+    "sanskrit_name": "Asana59",
+    "difficulty": "Intermediate",
+    "duration_seconds": 88,
+    "video_link": "https://youtube.com/watch?v=example-asana59",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 60",
+    "sanskrit_name": "Asana60",
+    "difficulty": "Advanced",
+    "duration_seconds": 89,
+    "video_link": "https://youtube.com/watch?v=example-asana60",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 61",
+    "sanskrit_name": "Asana61",
+    "difficulty": "Beginner",
+    "duration_seconds": 90,
+    "video_link": "https://youtube.com/watch?v=example-asana61",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 62",
+    "sanskrit_name": "Asana62",
+    "difficulty": "Intermediate",
+    "duration_seconds": 91,
+    "video_link": "https://youtube.com/watch?v=example-asana62",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 63",
+    "sanskrit_name": "Asana63",
+    "difficulty": "Advanced",
+    "duration_seconds": 92,
+    "video_link": "https://youtube.com/watch?v=example-asana63",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 64",
+    "sanskrit_name": "Asana64",
+    "difficulty": "Beginner",
+    "duration_seconds": 93,
+    "video_link": "https://youtube.com/watch?v=example-asana64",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 65",
+    "sanskrit_name": "Asana65",
+    "difficulty": "Intermediate",
+    "duration_seconds": 94,
+    "video_link": "https://youtube.com/watch?v=example-asana65",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 66",
+    "sanskrit_name": "Asana66",
+    "difficulty": "Advanced",
+    "duration_seconds": 95,
+    "video_link": "https://youtube.com/watch?v=example-asana66",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 67",
+    "sanskrit_name": "Asana67",
+    "difficulty": "Beginner",
+    "duration_seconds": 96,
+    "video_link": "https://youtube.com/watch?v=example-asana67",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 68",
+    "sanskrit_name": "Asana68",
+    "difficulty": "Intermediate",
+    "duration_seconds": 97,
+    "video_link": "https://youtube.com/watch?v=example-asana68",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 69",
+    "sanskrit_name": "Asana69",
+    "difficulty": "Advanced",
+    "duration_seconds": 98,
+    "video_link": "https://youtube.com/watch?v=example-asana69",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 70",
+    "sanskrit_name": "Asana70",
+    "difficulty": "Beginner",
+    "duration_seconds": 99,
+    "video_link": "https://youtube.com/watch?v=example-asana70",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 71",
+    "sanskrit_name": "Asana71",
+    "difficulty": "Intermediate",
+    "duration_seconds": 100,
+    "video_link": "https://youtube.com/watch?v=example-asana71",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 72",
+    "sanskrit_name": "Asana72",
+    "difficulty": "Advanced",
+    "duration_seconds": 101,
+    "video_link": "https://youtube.com/watch?v=example-asana72",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 73",
+    "sanskrit_name": "Asana73",
+    "difficulty": "Beginner",
+    "duration_seconds": 102,
+    "video_link": "https://youtube.com/watch?v=example-asana73",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 74",
+    "sanskrit_name": "Asana74",
+    "difficulty": "Intermediate",
+    "duration_seconds": 103,
+    "video_link": "https://youtube.com/watch?v=example-asana74",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 75",
+    "sanskrit_name": "Asana75",
+    "difficulty": "Advanced",
+    "duration_seconds": 104,
+    "video_link": "https://youtube.com/watch?v=example-asana75",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 76",
+    "sanskrit_name": "Asana76",
+    "difficulty": "Beginner",
+    "duration_seconds": 105,
+    "video_link": "https://youtube.com/watch?v=example-asana76",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 77",
+    "sanskrit_name": "Asana77",
+    "difficulty": "Intermediate",
+    "duration_seconds": 106,
+    "video_link": "https://youtube.com/watch?v=example-asana77",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 78",
+    "sanskrit_name": "Asana78",
+    "difficulty": "Advanced",
+    "duration_seconds": 107,
+    "video_link": "https://youtube.com/watch?v=example-asana78",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 79",
+    "sanskrit_name": "Asana79",
+    "difficulty": "Beginner",
+    "duration_seconds": 108,
+    "video_link": "https://youtube.com/watch?v=example-asana79",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 80",
+    "sanskrit_name": "Asana80",
+    "difficulty": "Intermediate",
+    "duration_seconds": 109,
+    "video_link": "https://youtube.com/watch?v=example-asana80",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 81",
+    "sanskrit_name": "Asana81",
+    "difficulty": "Advanced",
+    "duration_seconds": 110,
+    "video_link": "https://youtube.com/watch?v=example-asana81",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  },
+  {
+    "english_name": "Yoga Pose 82",
+    "sanskrit_name": "Asana82",
+    "difficulty": "Beginner",
+    "duration_seconds": 111,
+    "video_link": "https://youtube.com/watch?v=example-asana82",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Strength"
+  },
+  {
+    "english_name": "Yoga Pose 83",
+    "sanskrit_name": "Asana83",
+    "difficulty": "Intermediate",
+    "duration_seconds": 112,
+    "video_link": "https://youtube.com/watch?v=example-asana83",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Balance"
+  },
+  {
+    "english_name": "Yoga Pose 84",
+    "sanskrit_name": "Asana84",
+    "difficulty": "Advanced",
+    "duration_seconds": 113,
+    "video_link": "https://youtube.com/watch?v=example-asana84",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Restorative"
+  },
+  {
+    "english_name": "Yoga Pose 85",
+    "sanskrit_name": "Asana85",
+    "difficulty": "Beginner",
+    "duration_seconds": 114,
+    "video_link": "https://youtube.com/watch?v=example-asana85",
+    "instructions": "Practice with awareness and proper alignment",
+    "breathing": "Deep, steady breaths",
+    "benefits": [
+      "Improves flexibility",
+      "Strengthens body",
+      "Calms mind"
+    ],
+    "precautions": "Practice safely",
+    "modifications": "Modify as needed",
+    "category": "Flexibility"
+  }
+]
