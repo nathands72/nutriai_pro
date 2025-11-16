@@ -38,7 +38,7 @@ with col2:
     st.metric("Workouts Completed", workouts)
 
 with col3:
-    meals = sum(1 for log in logs if log.get("calories_consumed", 0) > 0)
+    meals = sum(1 for log in logs if (log.get("calories_consumed") or 0) > 0)
     st.metric("Meals Logged", meals)
 
 with col4:
@@ -51,8 +51,13 @@ with col4:
     st.metric("Meditation Streak", f"{meditation_streak} days 🔥")
 
 with col5:
-    current_weight = user_profile.get("weight_kg", 0)
-    starting_weight = logs[-1].get("weight_kg", current_weight) if logs else current_weight
+    current_weight = user_profile.get("weight_kg") or 0
+    if logs:
+        starting_weight = logs[-1].get("weight_kg")
+        if starting_weight is None:
+            starting_weight = current_weight
+    else:
+        starting_weight = current_weight
     weight_change = current_weight - starting_weight
     st.metric("Current Weight", f"{current_weight:.1f} kg", f"{weight_change:+.1f} kg")
 
